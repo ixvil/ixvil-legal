@@ -199,7 +199,8 @@
     "name": "Bloom Bird",
     "tagline": "Tap to flap through the garden",
     "emoji": "🐦",
-    "colorHex": "4ADE80"
+    "colorHex": "4ADE80",
+    "playStore": true
   },
   {
     "gameID": "numberlink",
