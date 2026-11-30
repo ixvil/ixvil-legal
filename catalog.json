@@ -119,7 +119,8 @@
     "name": "Merge Garden",
     "tagline": "Merge, grow, discover",
     "emoji": "🌱",
-    "colorHex": "4ADE80"
+    "colorHex": "4ADE80",
+    "playStore": true
   },
   {
     "gameID": "idlebakery",
