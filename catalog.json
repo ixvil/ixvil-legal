@@ -183,7 +183,8 @@
     "name": "Jigsaw Bloom",
     "tagline": "Relaxing jigsaw puzzles",
     "emoji": "🧩",
-    "colorHex": "F472B6"
+    "colorHex": "F472B6",
+    "playStore": true
   },
   {
     "gameID": "knifetoss",
