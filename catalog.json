@@ -175,7 +175,8 @@
     "name": "Word Bloom",
     "tagline": "Find the hidden words",
     "emoji": "🔤",
-    "colorHex": "FFD93D"
+    "colorHex": "FFD93D",
+    "playStore": true
   },
   {
     "gameID": "jigsawbloom",
