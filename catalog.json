@@ -215,7 +215,8 @@
     "name": "Brick Bloom",
     "tagline": "Aim, bounce, break the bricks",
     "emoji": "🧱",
-    "colorHex": "FF5C6C"
+    "colorHex": "FF5C6C",
+    "playStore": true
   },
   {
     "gameID": "zendraw",
