@@ -463,5 +463,101 @@
     "emoji": "⏳",
     "colorHex": "E8B04A",
     "playStore": true
+  },
+  {
+    "gameID": "bossline",
+    "name": "Toy March",
+    "tagline": "Lead the tin army, beat the boss",
+    "emoji": "🪖",
+    "colorHex": "4E9A3F",
+    "playStore": true
+  },
+  {
+    "gameID": "deepvein",
+    "name": "Deep Vein",
+    "tagline": "Dig deep, build a mining empire",
+    "emoji": "⛏️",
+    "colorHex": "C08A3E",
+    "playStore": true
+  },
+  {
+    "gameID": "snowball",
+    "name": "Snowball Rush",
+    "tagline": "Roll, grow, smash the forts",
+    "emoji": "☃️",
+    "colorHex": "7EC8E3",
+    "playStore": true
+  },
+  {
+    "gameID": "skipstone",
+    "name": "Skipping Stone",
+    "tagline": "Skim stones across real lakes",
+    "emoji": "🪨",
+    "colorHex": "5B8CFF",
+    "playStore": true
+  },
+  {
+    "gameID": "busbench",
+    "name": "Bus Bench",
+    "tagline": "Fill each bus by colour",
+    "emoji": "🚌",
+    "colorHex": "FFD93D",
+    "playStore": true
+  },
+  {
+    "gameID": "cubeblast",
+    "name": "Cube Blast",
+    "tagline": "Tap cubes, blast rockets",
+    "emoji": "🧊",
+    "colorHex": "FF5C6C",
+    "playStore": true
+  },
+  {
+    "gameID": "dominorun",
+    "name": "Domino Run",
+    "tagline": "Outrun the falling chain",
+    "emoji": "🁢",
+    "colorHex": "F472B6",
+    "playStore": true
+  },
+  {
+    "gameID": "duskping",
+    "name": "Dusk Ping",
+    "tagline": "Ping the dark, find the moths",
+    "emoji": "🦇",
+    "colorHex": "8B5CF6",
+    "playStore": true
+  },
+  {
+    "gameID": "marginflight",
+    "name": "Margin Flight",
+    "tagline": "Glide through a doodled notebook",
+    "emoji": "✈️",
+    "colorHex": "2DD4BF",
+    "playStore": true
+  },
+  {
+    "gameID": "sandsieve",
+    "name": "Sand Sieve",
+    "tagline": "Dig channels, sort the sand",
+    "emoji": "⏳",
+    "colorHex": "E8B04A",
+    "playStore": true
+  },
+  {
+    "gameID": "sunshade",
+    "name": "Sunshade",
+    "tagline": "Bend the shadows, guide the snail",
+    "emoji": "🐌",
+    "colorHex": "FF9F43",
+    "playStore": true
+  },
+  {
+    "gameID": "tippoint",
+    "name": "Tip Point",
+    "tagline": "Drop weights, keep it level",
+    "emoji": "⚖️",
+    "colorHex": "4ADE80",
+    "playStore": true
   }
 ]
