@@ -167,7 +167,8 @@
     "name": "Mine Bloom",
     "tagline": "Classic minesweeper, fresh look",
     "emoji": "💣",
-    "colorHex": "FF5C6C"
+    "colorHex": "FF5C6C",
+    "playStore": true
   },
   {
     "gameID": "wordbloom",
