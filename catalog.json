@@ -231,7 +231,8 @@
     "name": "Pulse Dash",
     "tagline": "Jump to the beat, dodge the spikes",
     "emoji": "⚡️",
-    "colorHex": "5B8CFF"
+    "colorHex": "5B8CFF",
+    "playStore": true
   },
   {
     "gameID": "skyhop",
