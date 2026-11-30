@@ -273,7 +273,8 @@
     "tagline": "Run, jump, stomp through worlds",
     "emoji": "🏃",
     "colorHex": "FF9F43",
-    "slot": 36
+    "slot": 36,
+    "playStore": true
   },
   {
     "gameID": "swarmsurvivor",
