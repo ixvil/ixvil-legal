@@ -207,7 +207,8 @@
     "name": "Number Link",
     "tagline": "Match pairs, clear the numbers",
     "emoji": "🔟",
-    "colorHex": "5B8CFF"
+    "colorHex": "5B8CFF",
+    "playStore": true
   },
   {
     "gameID": "brickbloom",
