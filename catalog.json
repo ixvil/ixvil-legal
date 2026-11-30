@@ -151,7 +151,8 @@
     "name": "Pipe Flow",
     "tagline": "Rotate pipes, let it flow",
     "emoji": "🔧",
-    "colorHex": "A78BFA"
+    "colorHex": "A78BFA",
+    "playStore": true
   },
   {
     "gameID": "pairup",
