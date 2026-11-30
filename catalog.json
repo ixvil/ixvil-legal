@@ -159,7 +159,8 @@
     "name": "Pair Up",
     "tagline": "Connect matching pairs",
     "emoji": "🀄",
-    "colorHex": "F472B6"
+    "colorHex": "F472B6",
+    "playStore": true
   },
   {
     "gameID": "minebloom",
